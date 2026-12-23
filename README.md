@@ -1,17 +1,30 @@
-# Nebula Add-ons
+# Nebula Add-ons and Margin apps
 
-Optional apps for Nebula, distributed as signed `.nbaddon` release assets:
+Optional apps for [Nebula](https://github.com/M2AF/Nebula), published as signed `.nbaddon` files. Four of the Margin apps also have a Windows installer and run without Nebula.
 
-- **Agent Office** — coordinate coding agents in a shared office.
-- **Margin Markdown** — edit Markdown documents with live preview and agent tools.
-- **Margin PDF** — read and edit PDFs, run offline OCR, fill forms, and sign documents.
+**[Download the latest release](https://github.com/M2AF/nebula-addons/releases/latest)**. It always holds every add-on.
 
-In Nebula, open **Settings → Add-ons** and choose **Download & install**. Close and reopen Nebula after installing, updating or removing an app.
+| App | What it does | Nebula add-on | Standalone for Windows |
+|---|---|---|---|
+| Agent Office | Coordinate coding agents in a shared office | Yes | No |
+| Margin Markdown | Write Markdown with a live preview | Yes | Yes |
+| Margin PDF | Read, edit, fill in and sign PDFs, with offline text recognition | Yes | Yes |
+| Margin Photoshoot | Edit photos in layers | Yes | Yes |
+| Margin E-Books | Read e-books, with a library and read aloud | Yes | Yes |
+| Margin Videoshoot | Edit video on a timeline | Yes | No |
+| Margin Word | Write and edit documents | Yes | No |
+| Blender Studio | Connect Blender to Nebula | Yes | No |
 
-For offline installation, download a `.nbaddon` file from [Releases](https://github.com/M2AF/nebula-addons/releases) and choose **Install app file…** in Nebula. Nebula verifies each package against its pinned publisher signature and checksum before installing it.
+## Install in Nebula
 
-Removing an add-on keeps document files and local recovery data. Agent Wallet remains available through its existing separate installation flow.
+Open **Settings → Add-ons** and choose **Download & install**. To install from a file, download a `.nbaddon` from the release and choose **Install app file…**. Close and reopen Nebula after installing, updating or removing an app.
 
-These packages require a Nebula build with multi-file app support. Older builds that support only Agent Wallet's package format cannot install these apps.
+Nebula checks each package against its pinned publisher signature and checksum before installing it. Removing an add-on keeps your documents and local recovery data.
 
-This repository hosts distribution packages. No signing private keys or user data are published here. Packages include their available runtime/dependency license notices.
+## Install a Margin app on its own
+
+Download its `Setup` file from the release and run it. The installers need 64-bit Windows 10 or 11. They are not signed, so Windows may show a SmartScreen warning.
+
+## Source and licences
+
+The Margin apps are part of Nebula, which is AGPL-3.0-or-later. Packages include the licence notices of the components they use. This repository hosts the packages only.
